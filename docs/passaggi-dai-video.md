@@ -4,6 +4,8 @@ Questi passaggi vengono da trascrizioni e descrizioni di tre video guardati in u
 
 I tre video sono adatti a pezzi **meccanici** (piani, cilindri, fori, smussi). Il metodo di `SKILL.md` resta il riferimento per le superfici libere e rumorose.
 
+Un quarto video, sulle **superfici libere** (plancia di un'auto), è riassunto nella sezione 6.
+
 ## 1. Flusso per sezioni (comune ai tre video)
 Idea: invece di convertire la mesh, la si usa come riferimento e si ricostruisce il pezzo con schizzi, estrusioni e tagli normali, che restano parametrici.
 
@@ -39,6 +41,22 @@ Il video 1 usa le web app gratuite **Cutaway** (Slice per tagliare le sezioni, F
 ## 5. Limiti dichiarati dagli autori
 - Il video 3: sezioni di mesh usate "circa il 90% delle volte", ma per superfici organiche (spoiler, paraurti) con Fusion c'è molta più fatica. Il video 3 confronta con programmi dedicati a pagamento.
 - Con la licenza Education: uso non commerciale e al massimo 10 progetti attivi insieme (dal video 3).
+
+## 6. Superfici libere da scansione: video sulla plancia WRX (non ancora provato)
+Video: [Reverse Engineer Car Parts for 3D Printing | WRX Dash Pod](https://www.youtube.com/watch?v=rX7RmWEzP_w), canale Learn Everything About Design, circa 56 minuti. Ricavato dalla trascrizione automatica completa e da alcuni fotogrammi.
+
+Idea: la scansione è solo un riferimento. Si costruiscono poche superfici pulite, più grandi del necessario, e poi si tagliano tra loro.
+
+1. **Preparazione (2:25-3:30).** Portare la scansione vicino all'origine e renderla non selezionabile. Se il pezzo non è simmetrico, non forzare la simmetria.
+2. **Profili (5:00-8:40).** Sezioni della mesh ricalcate a mano con spline, poi sweep. Per le forme complesse l'autore non usa l'adattamento automatico delle curve.
+3. **Superfici a zone (8:50-15:00).** Con Forms, una patch per ogni zona separata da uno spigolo netto (frontale, fianco, retro), con aggancio agli oggetti (object snap).
+4. **Poche facce (circa 9:55).** Aggiungere un bordo solo dove la superficie non segue il pezzo.
+5. **Aggancio alla mesh (17:50-19:10).** Prima di usare *Pull* portare i punti all'esterno della scansione, altrimenti possono agganciarsi al lato sbagliato.
+6. **Bordi (13:50-23:20).** Non inseguire il contorno: estendere le superfici oltre il bordo, tagliarle con una superficie utensile e cucirle. In Fusion il taglio si fa una superficie alla volta.
+7. **Loft (32:00-36:40).** Usare profili con angoli arrotondati e, se serve, dividerli sul piano di mezzo. Le guide (*rails*) possono torcere la superficie.
+8. **Finitura (37:00-43:00).** Raccordi a lunghezza di corda, che mantengono larghezza uniforme anche se cambia l'angolo tra le facce, poi *Thicken* (3 mm nel video).
+
+**Limite dichiarato dall'autore:** in Fusion la vicinanza alla scansione si giudica a occhio. Nel programma dedicato QuickSurface (dal minuto 44) c'è un'analisi a colori e l'autore ottiene un risultato più preciso in meno di 10 minuti. L'autore è affiliato a QuickSurface. La versione personale esclude l'uso commerciale ed esporta solo STL.
 
 ## Cosa non è stato letto
 Il video 2 dura 1 ora e 7 minuti: ho letto la trascrizione fino a circa 1:04:48. Il resto (rifiniture finali ed esportazione) non l'ho letto. Gli altri video della playlist di Making for Motorsport e le altre proposte della colonna laterale di YouTube non li ho guardati.
