@@ -4,7 +4,7 @@ Questi passaggi vengono da trascrizioni e descrizioni di video guardati in un br
 
 I tre video sono adatti a pezzi **meccanici** (piani, cilindri, fori, smussi). Il metodo di `SKILL.md` resta il riferimento per le superfici libere e rumorose.
 
-Un quarto video, sulle **superfici libere** (plancia di un'auto), è riassunto nella sezione 6. Un quinto (supporto manometri, schizzi e Forms) è nella sezione 7.
+Un quarto video, sulle **superfici libere** (plancia di un'auto), è riassunto nella sezione 6. Un quinto (supporto manometri, schizzi e Forms) è nella sezione 7. Un sesto (una superficie unica poi ritagliata) è nella sezione 8.
 
 ## 1. Flusso per sezioni (comune ai tre video)
 Idea: invece di convertire la mesh, la si usa come riferimento e si ricostruisce il pezzo con schizzi, estrusioni e tagli normali, che restano parametrici.
@@ -67,6 +67,16 @@ Video: [How to Reverse Engineer a 3D scan for Dummies!](https://www.youtube.com/
 4. **Forms (11:25-17:00).** Patch 3x3 con simmetria, poi *Clear symmetry* e unione delle patch (*Merge edges*) con lo stesso numero di bordi per lato. Poi spessore.
 5. **Fori e innesti (da 17:50).** Schizzi ed estrusioni normali. Indicazione dell'autore (27:39): tenere gli schizzi semplici.
 6. **Tolleranze (37:00-46:40).** Misurare tre volte e fare stampe di prova. Per manometri da 2,05 pollici: foro 2,085 largo, foro 2,055 (circa 0,13 mm in più sul diametro) stretto. Valori validi per la sua stampante e il suo ABS.
+
+## 8. Video "una superficie e poi il ritaglio" (non ancora provato)
+Video: [Fusion 360 Reverse Engineering: Mesh to Parametric Solid Model](https://www.youtube.com/watch?v=c_whgpIRgEQ), canale Vector 3D Design, 37 minuti. Non ha spiegazioni a voce: ricavato solo da pochi fotogrammi, i passaggi intermedi possono mancare.
+
+1. **Profilo di lato (circa 1:10).** Nella vista frontale, una spline lunga con pochi punti segue la curva del pezzo.
+2. **Superficie unica (circa 3:20).** Con Forms, una sola superficie segue il profilo e copre tutta la larghezza.
+3. **Aggiustamento (7:00-15:40).** Superficie divisa in una griglia di facce; vertici e bordi spostati fino ad aderire alla scansione.
+4. **Contorno e aperture (circa 22:30).** Schizzo disegnato guardando il pezzo dall'alto.
+5. **Taglio (circa 29:10).** Schizzi estrusi come superfici per ritagliare contorno e aperture.
+6. **Risultato (circa 37:00).** Telaio con spessore e bordi arrotondati (il passaggio dello spessore non è stato visto).
 
 ## Cosa non è stato letto
 Il video 2 dura 1 ora e 7 minuti: ho letto la trascrizione fino a circa 1:04:48. Il resto (rifiniture finali ed esportazione) non l'ho letto. Gli altri video della playlist di Making for Motorsport e le altre proposte della colonna laterale di YouTube non li ho guardati.

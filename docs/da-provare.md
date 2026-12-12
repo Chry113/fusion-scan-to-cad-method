@@ -14,7 +14,7 @@ Elenco di strumenti e tecniche trovati nella documentazione ufficiale e in proge
 - ScanImprover (github.com/SphaeroX/ScanImprover): riparazione e allineamento della scansione prima di Fusion.
 
 ## Video
-Cinque video sono stati guardati: i passaggi sono in `docs/passaggi-dai-video.md`. Restano da guardare la playlist "Reverse Engineering - Fusion360" di Making for Motorsport e gli altri consigliati da YouTube.
+Sei video sono stati guardati: i passaggi sono in `docs/passaggi-dai-video.md`. Restano da guardare la playlist "Reverse Engineering - Fusion360" di Making for Motorsport e gli altri consigliati da YouTube.
 
 ## Come promuovere una voce a regola del metodo
 1. Provarla su un pezzo reale e annotare il risultato (numeri, vista dall'alto).
