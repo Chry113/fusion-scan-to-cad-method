@@ -26,6 +26,15 @@ Nata dal progetto reale di un copristrumentazione moto (scansione rumorosa, ripa
 - Il bordo deve essere un'unica superficie continua, senza cuciture.
 - Spessore con Thicken sulla superficie; corpo finale = un solo solido.
 
+## 2 bis. Alternativa per una parete sottile: una superficie unica adattata alla scansione
+Provata sul copristrumentazione (parete a C, 3 mm), dal metodo "una superficie e poi il ritaglio" visto in video; il calcolo della superficie e' scritto a parte (`scripts/superficie_unica/`).
+1. Traccia una linea guida che segue la parete vista dall'alto. Tieni solo i nodi della faccia interna (quella che appoggia sul veicolo).
+2. Adatta ai nodi una B-spline bicubica (parametri: posizione lungo la guida e quota), ricalcolando a ogni giro la posizione di ogni punto sulla superficie. Senza questo ricalcolo gli angoli svasati sbagliavano di molti millimetri.
+3. Controlla il residuo anche nelle zone sporgenti: un filtro troppo stretto le scarta senza avvisare.
+4. Ritaglia il bordo con una curva spline, non con tratti dritti (restano spigoli visibili).
+5. Spessore verso l'esterno, base piana, raccordo sulle punte.
+6. Le linguette con i fori restano fuori: vanno modellate a parte.
+
 ## 3. Rendere uguale una parete a quella del lato opposto (SENZA gradini)
 Metodo che ha funzionato (sketch a spline + estrusione):
 1. Scegli il lato di riferimento. Misura la differenza tra i due lati prima di intervenire.
@@ -61,4 +70,4 @@ Metodo che ha funzionato (sketch a spline + estrusione):
 - Estrarre un solo profilo da uno schizzo che contiene geometria proiettata: gli spigoli proiettati dividono il profilo. Raccogli tutti i profili che formano la regione.
 
 ## Note API Fusion verificate
-Vedi `scripts/fusion_helpers.py`.
+Vedi `scripts/fusion_helpers.py` e `scripts/superficie_unica/`.

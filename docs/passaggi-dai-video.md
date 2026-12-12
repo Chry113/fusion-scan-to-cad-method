@@ -69,6 +69,8 @@ Video: [How to Reverse Engineer a 3D scan for Dummies!](https://www.youtube.com/
 6. **Tolleranze (37:00-46:40).** Misurare tre volte e fare stampe di prova. Per manometri da 2,05 pollici: foro 2,085 largo, foro 2,055 (circa 0,13 mm in più sul diametro) stretto. Valori validi per la sua stampante e il suo ABS.
 
 ## 8. Video "una superficie e poi il ritaglio" (non ancora provato)
+
+**Aggiornamento:** l'idea "una superficie e poi il ritaglio" e' stata poi provata sul copristrumentazione, con un calcolo della superficie diverso da quello del video (vedi `SKILL.md`, sezione 2 bis). I passaggi specifici del video restano non provati.
 Video: [Fusion 360 Reverse Engineering: Mesh to Parametric Solid Model](https://www.youtube.com/watch?v=c_whgpIRgEQ), canale Vector 3D Design, 37 minuti. Non ha spiegazioni a voce: ricavato solo da pochi fotogrammi, i passaggi intermedi possono mancare.
 
 1. **Profilo di lato (circa 1:10).** Nella vista frontale, una spline lunga con pochi punti segue la curva del pezzo.

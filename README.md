@@ -46,6 +46,7 @@ Se invece ti serve solo convertire una mesh già pulita (derivata da un CAD) in 
 |---|---|
 | `SKILL.md` | La linea guida completa, in forma di skill per agenti e di checklist. |
 | `scripts/fusion_helpers.py` | Funzioni per l'API Python di Fusion, eseguite con successo su un progetto reale. |
+| `scripts/superficie_unica/` | Tre passi: superficie B-spline adattata alla faccia interna, ritaglio del bordo e spessore, raccordo delle punte. Parametri legati al pezzo del caso reale. |
 | `docs/caso-copristrumentazione.md` | Il caso reale con decisioni ed errori. |
 | `docs/passaggi-dai-video.md` | Passaggi ricavati da sei video di reverse engineering (pezzi meccanici, superfici libere, Forms), **non ancora provati**. |
 | `docs/da-provare.md` | Strumenti e tecniche trovati nella documentazione e da altri autori, **non ancora provati** qui. |

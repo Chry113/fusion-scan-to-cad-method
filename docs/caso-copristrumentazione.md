@@ -22,3 +22,20 @@ Pezzo interno di una moto d'epoca, scansione STL rumorosa, un lato riparato con 
 
 ## Lezione
 Quando due lati non sono davvero simmetrici, non sostituire le superfici: modifica solo il profilo del bordo e mantieni la superficie della parete. Poi controlla con numeri e con una vista dall'alto prima di dire che e' finito.
+
+## Secondo giro: ripartenza dalla scansione (superficie unica)
+Risultato approvato a video dall'utente in Fusion; non ancora stampato ne' provato sulla moto.
+
+| Controllo | Valore |
+|---|---|
+| Faccia interna, distanza mediana dalla scansione | 0.07 mm (500 punti a campione, versione a bordo dritto) |
+| Faccia esterna, distanza mediana | 0.51 mm (causa non verificata) |
+| Bordo finale, distanza mediana dai nodi della scansione | 1.2 mm |
+| Corpo finale | un solo solido, 3 mm, base piana a 0.4 mm |
+
+Errori fatti e corretti:
+- Filtro troppo stretto sulla distanza dalla guida: scartava i punti degli angoli alti, con scarti fino a circa 25 mm.
+- Bordo a segmenti dritti: spigoli visibili sulle punte; risolto con una curva spline.
+- Errore di unita' nel profilo del bordo: il taglio eliminava tutta la superficie.
+
+Non fatto: linguette con i fori; i due bracci non sono stati resi simmetrici.
