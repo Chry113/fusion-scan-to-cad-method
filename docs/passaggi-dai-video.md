@@ -1,10 +1,10 @@
-# Passaggi ricavati da tre video di reverse engineering in Fusion
+# Passaggi ricavati da video di reverse engineering in Fusion
 
-Questi passaggi vengono da trascrizioni e descrizioni di tre video guardati in un browser. **Nessuno è stato ancora provato in questo metodo**: restano qui finché non vengono verificati su un pezzo reale, e solo allora si spostano in `SKILL.md`.
+Questi passaggi vengono da trascrizioni e descrizioni di video guardati in un browser. **Nessuno è stato ancora provato in questo metodo**: restano qui finché non vengono verificati su un pezzo reale, e solo allora si spostano in `SKILL.md`.
 
 I tre video sono adatti a pezzi **meccanici** (piani, cilindri, fori, smussi). Il metodo di `SKILL.md` resta il riferimento per le superfici libere e rumorose.
 
-Un quarto video, sulle **superfici libere** (plancia di un'auto), è riassunto nella sezione 6.
+Un quarto video, sulle **superfici libere** (plancia di un'auto), è riassunto nella sezione 6. Un quinto (supporto manometri, schizzi e Forms) è nella sezione 7.
 
 ## 1. Flusso per sezioni (comune ai tre video)
 Idea: invece di convertire la mesh, la si usa come riferimento e si ricostruisce il pezzo con schizzi, estrusioni e tagli normali, che restano parametrici.
@@ -57,6 +57,16 @@ Idea: la scansione è solo un riferimento. Si costruiscono poche superfici pulit
 8. **Finitura (37:00-43:00).** Raccordi a lunghezza di corda, che mantengono larghezza uniforme anche se cambia l'angolo tra le facce, poi *Thicken* (3 mm nel video).
 
 **Limite dichiarato dall'autore:** in Fusion la vicinanza alla scansione si giudica a occhio. Nel programma dedicato QuickSurface (dal minuto 44) c'è un'analisi a colori e l'autore ottiene un risultato più preciso in meno di 10 minuti. L'autore è affiliato a QuickSurface. La versione personale esclude l'uso commerciale ed esporta solo STL.
+
+## 7. Video sul supporto manometri Lexus (non ancora provato)
+Video: [How to Reverse Engineer a 3D scan for Dummies!](https://www.youtube.com/watch?v=tENMBrT9yfQ), Rookie Engineering ep. 14 (Siraj Meera). Ricavato dalla trascrizione completa e da pochi fotogrammi. L'autore dichiara di stare ancora imparando: vale come esempio di flusso.
+
+1. **Scala (1:22-2:10).** Confrontare una quota della mesh con la stessa quota presa sul pezzo vero. Nel video la mesh risulta 25,4 volte più grande: dai numeri è un errore di unità (STL in millimetri importato in pollici, deduzione nostra), evitabile scegliendo **mm** in *Inserisci mesh*.
+2. **Allineamento (3:20-6:40).** Design ibrido, mesh trasformata in componente, *Unground* e componente attivo. Piano su tre punti nella zona più piatta, cerchio con due linee perpendicolari, poi vincoli sull'origine.
+3. **Piani di riferimento (8:50-11:20).** Piani su tre punti e piani offset sui bordi importanti.
+4. **Forms (11:25-17:00).** Patch 3x3 con simmetria, poi *Clear symmetry* e unione delle patch (*Merge edges*) con lo stesso numero di bordi per lato. Poi spessore.
+5. **Fori e innesti (da 17:50).** Schizzi ed estrusioni normali. Indicazione dell'autore (27:39): tenere gli schizzi semplici.
+6. **Tolleranze (37:00-46:40).** Misurare tre volte e fare stampe di prova. Per manometri da 2,05 pollici: foro 2,085 largo, foro 2,055 (circa 0,13 mm in più sul diametro) stretto. Valori validi per la sua stampante e il suo ABS.
 
 ## Cosa non è stato letto
 Il video 2 dura 1 ora e 7 minuti: ho letto la trascrizione fino a circa 1:04:48. Il resto (rifiniture finali ed esportazione) non l'ho letto. Gli altri video della playlist di Making for Motorsport e le altre proposte della colonna laterale di YouTube non li ho guardati.
