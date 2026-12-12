@@ -8,7 +8,7 @@ description: Linea guida per ricostruire in Fusion 360 un pezzo (auto, moto) da 
 Nata dal progetto reale di un copristrumentazione moto (scansione rumorosa, riparazioni con colla a caldo, due lati quasi simmetrici). Ogni regola qui sotto e' stata provata; le cose che hanno fallito sono nella sezione "Cosa NON fare".
 
 ## 0. Prima di iniziare (sempre)
-1. Cerca un metodo gia' esistente: GitHub (librerie, script, skill) e video YouTube sul reverse engineering di pezzi con Fusion (Forms, superfici da mesh). Non inventare un metodo se ne esiste uno.
+1. Cerca un metodo gia' esistente: GitHub (librerie, script, skill) e video YouTube sul reverse engineering di pezzi con Fusion (Forms, superfici da mesh). Non inventare un metodo se ne esiste uno. Per pezzi meccanici (piani, cilindri, fori) vedi anche `docs/passaggi-dai-video.md`: tecniche viste in video, non ancora provate qui.
 2. Chiedi TUTTE le misure e le informazioni che ti servono in un unico messaggio, non a piu' riprese.
 3. Non sovrascrivere mai un file: ogni passo importante e' una nuova versione (`..._v1`, `..._v2`, ...), con STL esportato.
 4. Cambia solo cio' che e' stato chiesto. Il resto della forma non si tocca.

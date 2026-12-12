@@ -13,10 +13,8 @@ Elenco di strumenti e tecniche trovati nella documentazione ufficiale e in proge
 - mesh2cad (github.com/emirmrkaljevic/mesh2cad): da STL a STEP con superfici analitiche, adatto a pezzi meccanici senza raccordi.
 - ScanImprover (github.com/SphaeroX/ScanImprover): riparazione e allineamento della scansione prima di Fusion.
 
-## Video segnalati (non ancora guardati)
-- Playlist "Reverse Engineering - Fusion360" di Making for Motorsport.
-- "STL/Mesh to Solid in Fusion 360 - Reverse Engineering Workflow" (youtube.com/watch?v=0HlsKLEX0z4).
-- "I Rebuilt This Broken Part with a 3D Scanner and Fusion" (youtube.com/watch?v=zebAWY5Rfbk).
+## Video
+Tre video sono stati guardati: i passaggi sono in `docs/passaggi-dai-video.md`. Restano da guardare la playlist "Reverse Engineering - Fusion360" di Making for Motorsport e gli altri consigliati da YouTube.
 
 ## Come promuovere una voce a regola del metodo
 1. Provarla su un pezzo reale e annotare il risultato (numeri, vista dall'alto).
